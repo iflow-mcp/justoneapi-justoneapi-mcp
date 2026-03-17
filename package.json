@@ -1,11 +1,11 @@
 {
-  "name": "justoneapi-mcp",
+  "name": "@iflow-mcp/justoneapi-justoneapi-mcp",
   "version": "1.0.1",
   "type": "module",
   "description": "MCP server for JustOneAPI - expose API endpoints to AI assistants via Model Context Protocol",
   "main": "dist/index.js",
   "bin": {
-    "justoneapi-mcp": "dist/index.js"
+    "iflow-mcp-justoneapi-justoneapi-mcp": "dist/index.js"
   },
   "scripts": {
     "dev": "node --loader ts-node/esm src/index.ts",
